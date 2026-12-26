@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1526" />
+      <stop offset="62%" stop-color="#19283e" />
+      <stop offset="100%" stop-color="#2c241d" />
+    </linearGradient>
+    <radialGradient id="sunGlowM" cx="50%" cy="60%" r="36%">
+      <stop offset="0%" stop-color="#f6d18a" stop-opacity="0.48" />
+      <stop offset="65%" stop-color="#d79b57" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0b1526" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Full-bleed background for maskable safe-zone cropping -->
+  <rect width="512" height="512" fill="url(#bgM)" />
+  <rect width="512" height="512" fill="url(#sunGlowM)" />
+  <!-- Artwork centered comfortably within 70% safe zone -->
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <path d="M156 304 A100 100 0 0 1 356 304 Z" fill="#f3cf8d" opacity="0.95" />
+    <line x1="96" y1="308" x2="416" y2="308" stroke="#f6e0b3" stroke-width="11" stroke-linecap="round" opacity="0.9" />
+    <line x1="152" y1="342" x2="360" y2="342" stroke="#f3cf8d" stroke-width="9" stroke-linecap="round" opacity="0.65" />
+    <line x1="196" y1="376" x2="316" y2="376" stroke="#f3cf8d" stroke-width="8" stroke-linecap="round" opacity="0.4" />
+    <line x1="256" y1="112" x2="256" y2="184" stroke="#f8e8c8" stroke-width="10" stroke-linecap="round" opacity="0.9" />
+    <line x1="226" y1="138" x2="286" y2="138" stroke="#f8e8c8" stroke-width="10" stroke-linecap="round" opacity="0.9" />
+  </g>
+</svg>
